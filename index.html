@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reliability Results Dashboard</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="panel hero">
+        <h1>Reliability Results Dashboard</h1>
+        <p>
+          Live view for reliability test records with filtering, sorting, and schedule tracking.
+        </p>
+      </header>
+
+      <section class="panel">
+        <h2>Data Source</h2>
+        <div class="source-row">
+          <input
+            type="url"
+            data-source-url
+            aria-label="CSV or Google Sheet URL"
+            placeholder="Paste a CSV URL or Google Sheets URL"
+          />
+          <button type="button" data-save-source>Save URL</button>
+          <button type="button" data-refresh>Refresh</button>
+        </div>
+        <div class="source-row">
+          <label>
+            Auto-refresh:
+            <select data-refresh-interval aria-label="Auto refresh interval">
+              <option value="0">Off</option>
+              <option value="30">30s</option>
+              <option value="60" selected>60s</option>
+              <option value="120">2m</option>
+              <option value="300">5m</option>
+            </select>
+          </label>
+          <span class="muted" data-source-resolved></span>
+        </div>
+        <p class="status" data-status>Waiting for data...</p>
+      </section>
+
+      <nav class="tabs" aria-label="Dashboard views">
+        <button type="button" class="tab active" data-tab-button="results">Results</button>
+        <button type="button" class="tab" data-tab-button="gantt">Live Gantt</button>
+      </nav>
+
+      <section data-tab-panel="results">
+        <section class="panel">
+          <h2>Filters</h2>
+          <div class="filters">
+            <label>
+              Result
+              <select data-filter-status>
+                <option value="all">All</option>
+                <option value="pass">Pass</option>
+                <option value="fail">Fail</option>
+                <option value="unknown">Unknown</option>
+              </select>
+            </label>
+            <label>
+              Test
+              <select data-filter-test>
+                <option value="all">All Tests</option>
+              </select>
+            </label>
+            <label>
+              Search
+              <input type="search" data-filter-search placeholder="Unit, test, failure mode..." />
+            </label>
+            <label>
+              Sort By
+              <select data-sort-by>
+                <option value="date">Date</option>
+                <option value="status">Status</option>
+                <option value="test">Test</option>
+                <option value="unit">Unit</option>
+              </select>
+            </label>
+            <label>
+              Order
+              <select data-sort-order>
+                <option value="desc">Descending</option>
+                <option value="asc">Ascending</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <section class="kpis">
+          <article class="panel kpi">
+            <h3>Total Records</h3>
+            <p data-kpi-total>0</p>
+          </article>
+          <article class="panel kpi">
+            <h3>Pass</h3>
+            <p data-kpi-pass>0</p>
+          </article>
+          <article class="panel kpi">
+            <h3>Fail</h3>
+            <p data-kpi-fail>0</p>
+          </article>
+          <article class="panel kpi">
+            <h3>Failure Rate</h3>
+            <p data-kpi-failure-rate>0%</p>
+          </article>
+          <article class="panel kpi">
+            <h3>Unique Units</h3>
+            <p data-kpi-units>0</p>
+          </article>
+        </section>
+
+        <section class="grid">
+          <article class="panel">
+            <h2>Results Mix</h2>
+            <div class="bar-list" data-results-mix></div>
+          </article>
+
+          <article class="panel">
+            <h2>Top Failing Tests</h2>
+            <div class="bar-list" data-top-failing-tests></div>
+          </article>
+        </section>
+
+        <section class="panel">
+          <h2>Test Records (Filtered)</h2>
+          <div class="table-wrap">
+            <table>
+              <thead data-records-head></thead>
+              <tbody data-records-body></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section data-tab-panel="gantt" hidden>
+        <section class="summary">
+          <article class="panel metric">
+            <h3>Visible Tests</h3>
+            <p data-total-tasks>0</p>
+          </article>
+          <article class="panel metric">
+            <h3>Timeline Start</h3>
+            <p data-window-start>-</p>
+          </article>
+          <article class="panel metric">
+            <h3>Timeline End</h3>
+            <p data-window-end>-</p>
+          </article>
+        </section>
+
+        <section class="panel">
+          <h2>Live Gantt Chart</h2>
+          <div class="gantt-wrap">
+            <div class="gantt-chart">
+              <div class="gantt-axis" data-gantt-axis></div>
+              <div class="gantt-body" data-gantt-body></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Calendar Schedule</h2>
+          <p class="muted">
+            <code>S</code> marks a test flow start day and <code>E</code> marks an end day.
+          </p>
+          <div class="calendar-grid" data-calendar-schedule></div>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="./src/dashboard.js"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+Config 1,Config 2,Unit,SN,Test 1,Rel Notes,Test Time,Plan Start,Plan Finish,Test Location,Actual Start,Actual Finish,Lab Result,QT Results ,Fail rate,FA Report,Test Pictures,Test 2,Rel Notes,Test Time,Plan Start,Plan Finish,Test Location,Start,Finish,Lab Result,QT Results ,Fail rate,FA Report,Test Pictures,Test 3,Rel Notes,Test Time,Plan Start,Plan Finish,Test Location,Start,Finish,Lab Result,QT Results ,Fail rate,FA Report,Test Pictures
+x,,K1,,3 Corners Thermal Test - Operating,additional display shutoff command (tests >24 hrs),4 days,2026/3/2,2026/3/6,WMY,,,,,,,,Push test,countertop,5 days,2026/3/9,2026/3/13,3rd Party - MTSC or WMY New Fixture,,,,,,,,Salt Mist - Nonoperating,,1 day,2026/3/16,2026/3/17,WMY,,,,,,,
+,x,K2,,,,4 days,2026/3/9,2026/3/13,,,,,,,,,,floor mount,5 days,2026/3/16,2026/3/20,,,,,,,,,Storage Survivability (High) - Nonoperating,,4 days,2026/3/23,2026/3/27,WMY,,,,,,,
+x,,K3,,Temperature & Humidity Cycling - Operating,additional display shutoff command (tests >24 hrs),4 days,2026/3/2,2026/3/6,WMY,,,,,,,,"EMV Card Module Life Test (Metal Card Dip Test)
+
+25deg angle",fixture,3 days,2026/3/9,2026/3/14,3rd Party - MTSC or WMY New Fixture, ,,,,,,,Temperature/Humidity Cycling - Operating,,15 days,2026/3/16,2026/4/3,WMY,,,,,,,
+,x,K4,,,,4 days,2026/3/9,2026/3/13,,,,,,,,,Heavy set down,floor mount,2 days,2026/3/16,2026/3/18,WMY,,,,,,,,,,,,,,,,,,,,
+x,,K5,,Liquid Build Up,countertop,14 days,2026/3/3,2026/3/23,WMY,,,,,, ,,Reduced Drop Height,,1 day,2026/3/25,2026/3/25,WMY,,,,,,,,Vesa screw cycling,,5 days,2026/3/27,2026/4/2,WMY - Any Torque Requirement,,,,,,,
+x,,K6,,Heat Soak - Operating,additional display shutoff command (tests >24 hrs),4 days,2026/3/9,2026/3/13,WMY,,,,,,,,Liquid Spill in Card slots - Operating,countertop,4 days,2026/3/16,2026/3/19,WMY,,,,,,,,"Cable/connector Insertion
+(Connector Cycling)",,2 days,2026/3/23,2026/3/25,WMY - Manual,,,,,,,
+,x,K7,,,,4 days,2026/3/13,2026/3/17,,,,,,,,,,fixture,4 days,2026/3/18,2026/3/21,WMY,,,,,,,,Hang Test,wall mount,1 days,2026/3/23,2026/3/23,WMY ,,,,,,,
+x,,K8,,Thermal Skin Profile - Operating,,4 days,2026/3/13,2026/3/13,WMY,,,,,,,,Device drag test,floor mount,10 days,2026/3/16,2026/3/30,WMY- Test done manually - 1000 Cycles,,,,,,,,LED cycling,,3 days,2026/4/1,2026/4/3,WMY,,,,,,,
+,x,K9,,,,4 days,2026/3/17,2026/3/17,,,,,,,,,,countertop,10 days,2026/3/19,2026/4/2,,,,,,,,,Storage Survivability (Low) - Nonoperating,,4 days,2026/4/6,2026/4/9,WMY,,,,,,,
+x,,K10,,"EMV Card Module Life Test (Metal Card Dip Test)
+
+25deg and 0deg",fixture,3 days,2026/3/4,2026/3/8,3rd Party - MTSC  or WMY New Fixture,,,,,,,,Heavy set down,countertop,2 days,2026/3/10,2026/3/11,WMY,,,,,,,,Audio jack cycling,fixture,3 days,2026/3/13,2026/3/17,3rd Party - MTSC  or WMY New Fixture,,,,,,,
+,x,K11,,,fixture,3 days,2026/3/11,2026/3/15,,,,,,,,,Squeeze Test,,1 day,2026/3/18,2026/3/19,3rd Party - MTSC,,,,,,,,Button cycling ,fixture,2 days,2026/3/23,2026/3/25,,,,,,,,
+x,,K12,,"EMV Card Module Life Test (Plastic Card Dip Test)
+
+25deg and 0deg",fixture,3 days,2026/3/4,2026/3/8,3rd Party - MTSC  or WMY New Fixture,,,,,,,,Tip test ,countertop,1 day,2026/3/11,2026/3/11,WMY,,,,,,,,LCD Burn in - Operating,,2 days,2026/3/13,2026/3/16,WMY,,,,,,,
+,x,K13,,,fixture,3 days,2026/3/11,2026/3/15,,,,,,,,,,floor mount,1 day,2026/3/18,2026/3/18,,,,,,,,,,,2 days,2026/3/20,2026/3/23,WMY,,,,,,,
+x,,K14,,Dust - Nonoperating,countertop,1 day,2026/3/4,2026/3/5,WMY ,,,,,,,,Ball Drop,countertop,2 days,2026/3/6,2026/3/9,WMY - To share test method with customer,,,,,,,,ESD Test,,5 days,2026/3/11,2026/3/17,WMY,,,,,,,
+,x,K15,,,vesa mount,1 day,2026/3/10,2026/3/11,,,,,,,,,,,2 days,2026/3/13,2026/3/16,,,,,,,,,Display static load ,,5 days,2026/3/18,2026/3/24,WMY,,,,,,,
+x,,K16,,"Angle forced dip
+
+25deg angle",fixture,1 day,2026/3/23,2026/3/23,"3rd Party - MTSC  or WMY New Fixture
+",,,,,,,,Connector lateral force,,2 days,2026/3/24,2026/3/26,3rd Party - MTSC  or WMY New Fixture,,,,,,,,IPx4,"FYI test with all gaps sealed except emv, io ports, speaker",1 day,2026/3/20,2026/3/23,WMY - Need to check  if can remove the specimen table in IPX4 machine,,,,,,,
+,x,K17,,,,1 day,2026/3/24,2026/3/24,,,,,,,,,,,2 days,2026/3/26,2026/3/28,,,,,,,,,,,,,,,,,,,,,
+x,,K18,,"EMV Connector Reliability (Abuse testing)
+
+2x @ 25deg, 1x at 0deg",fixture,3 days,2026/3/9,2026/3/14,3rd Party - MTSC or  WMY New Fixture. ,,,,,,,,Liquid Build Up,vesa mount,14 days,2026/3/17,2026/4/3,WMY,,,,,,,,,,,,,,,,,,,,
+,x,K19,,,fixture,3 days,2026/3/16,2026/3/21,,,,,,,,,Random vibe,countertop,1 day,2026/3/24,2026/3/25,WMY,,,,,,,,Push TTF,fixture,,2026/3/30,2026/4/1,"3rd Party - MTSC or WMY New Fixture",,,,,,,
+,x,K20,,,fixture,3 days,2026/3/16,2026/3/21,,,,,,,,,Ball Drop,,2 days,2026/3/24,2026/3/26,WMY,,,,,,,,Storage Survivability (High) - Nonoperating,,4 days,2026/3/27,2026/3/31,WMY,,,,,,,

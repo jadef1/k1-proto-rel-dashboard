@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>K1 REL Gap/Step Spec Issue Report</title>
+<style>
+body{font-family:Arial,sans-serif;margin:24px;color:#0f172a;background:#f8fafc;}
+.card{background:white;padding:18px 20px;margin:14px 0;border:1px solid #e2e8f0;border-radius:10px;}
+h1{margin:0 0 10px;font-size:30px;} h2{margin:0 0 12px;font-size:22px;}
+p,li{line-height:1.45;} table{border-collapse:collapse;width:100%;}
+th,td{border:1px solid #e2e8f0;padding:8px 10px;text-align:left;font-size:14px;}
+th{background:#f1f5f9;} .muted{color:#475569;font-size:13px;}
+</style></head><body>
+<h1>K1 REL Gap/Step Spec-Based Issue Report</h1>
+<p class="muted">Generated: 2026-03-04 22:20:39 | Data: /Users/jadef_1/Desktop/K1 REL gap and step measurement.xlsx</p>
+<p class="muted">Spec source: /Users/jadef_1/Desktop/h303_gap-step_k1.pdf</p>
+<div class='card'>
+<h2>How Ranking Was Computed</h2>
+<ul>
+<li>Issue size = mean out-of-spec violation distance per point (bigger means further outside limits).</li>
+<li>Out-of-spec rate = percentage of observed values outside the point limit.</li>
+<li>Rows analyzed: 10 units with Config/SN data.</li>
+<li>Spec extracted from PDF callouts by point group (A/B/C/D/E/F/G/H).</li>
+<li>Note: B-step callout in the PDF is one-sided (0&lt;=S(0.05)); treated as lower-bound-only.</li>
+<li>Columns without callout limits (for example D12/D13) are excluded from spec ranking.</li>
+</ul>
+</div>
+<div class='card'>
+<h2>At-a-Glance Findings</h2>
+<ul>
+<li>Biggest spec issue point: Step back cover D6 (mean violation 0.295, OOS 100.0%).</li>
+<li>Overall out-of-spec observations: 91/480 (19.0%).</li>
+<li>Highest-risk section by mean violation: Step back cover.</li>
+</ul>
+</div>
+<div class='card'><h2>Point-Level Spec Violation Ranking</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" role="img" aria-label="Top Spec Violations by Point (Biggest -&gt; Smallest)">
+<rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="38" font-size="26" font-family="Arial, sans-serif" font-weight="700" fill="#111827">Top Spec Violations by Point (Biggest -&gt; Smallest)</text>
+<line x1="460" y1="60" x2="460" y2="580" stroke="#cbd5e1" stroke-width="1"/>
+<text x="450" y="85" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cover D6</text>
+<rect x="460" y="70" width="700.00" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="1168.00" y="85" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.295</text>
+<text x="450" y="119" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cover D4</text>
+<rect x="460" y="104" width="474.58" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="942.58" y="119" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.200</text>
+<text x="450" y="153" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cap plastic G3</text>
+<rect x="460" y="138" width="435.03" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="903.03" y="153" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.183</text>
+<text x="450" y="187" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cap plastic G2</text>
+<rect x="460" y="172" width="322.03" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="790.03" y="187" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.136</text>
+<text x="450" y="221" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cover D3</text>
+<rect x="460" y="206" width="276.84" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="744.84" y="221" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.117</text>
+<text x="450" y="255" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cover D5</text>
+<rect x="460" y="240" width="213.56" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="681.56" y="255" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.090</text>
+<text x="450" y="289" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cover D1</text>
+<rect x="460" y="274" width="201.69" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="669.69" y="289" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.085</text>
+<text x="450" y="323" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cover D11</text>
+<rect x="460" y="308" width="166.10" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="634.10" y="323" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.070</text>
+<text x="450" y="357" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cover D4</text>
+<rect x="460" y="342" width="154.24" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="622.24" y="357" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.065</text>
+<text x="450" y="391" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cap plastic G1</text>
+<rect x="460" y="376" width="142.37" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="610.37" y="391" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.060</text>
+<text x="450" y="425" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Display A2</text>
+<rect x="460" y="410" width="94.92" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="562.92" y="425" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.040</text>
+<text x="450" y="459" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cover D8</text>
+<rect x="460" y="444" width="83.05" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="551.05" y="459" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.035</text>
+<text x="450" y="493" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Display A1</text>
+<rect x="460" y="478" width="83.05" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="551.05" y="493" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.035</text>
+<text x="450" y="527" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cover D3</text>
+<rect x="460" y="512" width="71.19" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="539.19" y="527" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.030</text>
+<text x="450" y="561" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Display A4</text>
+<rect x="460" y="546" width="71.19" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="539.19" y="561" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.030</text>
+</svg>
+</div>
+<div class='card'><h2>Chart-to-Map Link</h2>
+<p>Connect ranked issues to physical K1 locations. Point links in tables open the map marker.</p>
+<p><a href="./k1_measurement_map.svg" target="_blank">Open full K1 measurement map</a></p>
+<img src="./k1_measurement_map.svg" alt="K1 measurement map" style="width:100%;max-width:1200px;border:1px solid #e2e8f0;border-radius:8px;">
+</div>
+<div class='card'><h2>Section-Level Spec Ranking</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="484" role="img" aria-label="Sections Ranked by Mean Spec Violation (Biggest -&gt; Smallest)">
+<rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="38" font-size="26" font-family="Arial, sans-serif" font-weight="700" fill="#111827">Sections Ranked by Mean Spec Violation (Biggest -&gt; Smallest)</text>
+<line x1="460" y1="60" x2="460" y2="444" stroke="#cbd5e1" stroke-width="1"/>
+<text x="450" y="85" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cover</text>
+<rect x="460" y="70" width="700.00" height="20" fill="#ea580c" opacity="0.90"/>
+<text x="1168.00" y="85" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.178</text>
+<text x="450" y="119" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cap plastic</text>
+<rect x="460" y="104" width="618.98" height="20" fill="#ea580c" opacity="0.90"/>
+<text x="1086.98" y="119" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.158</text>
+<text x="450" y="153" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cover</text>
+<rect x="460" y="138" width="140.95" height="20" fill="#ea580c" opacity="0.90"/>
+<text x="608.95" y="153" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.036</text>
+<text x="450" y="187" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cap plastic</text>
+<rect x="460" y="172" width="68.69" height="20" fill="#ea580c" opacity="0.90"/>
+<text x="536.69" y="187" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.017</text>
+<text x="450" y="221" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Display</text>
+<rect x="460" y="206" width="52.34" height="20" fill="#ea580c" opacity="0.90"/>
+<text x="520.34" y="221" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.013</text>
+<text x="450" y="255" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap power button</text>
+<rect x="460" y="240" width="9.81" height="20" fill="#ea580c" opacity="0.90"/>
+<text x="477.81" y="255" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.003</text>
+<text x="450" y="289" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap EMV trim</text>
+<rect x="460" y="274" width="9.81" height="20" fill="#ea580c" opacity="0.90"/>
+<text x="477.81" y="289" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.002</text>
+<text x="450" y="323" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Shell Antenna</text>
+<rect x="460" y="308" width="6.54" height="20" fill="#ea580c" opacity="0.90"/>
+<text x="474.54" y="323" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.002</text>
+<text x="450" y="357" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back logo</text>
+<rect x="460" y="342" width="0.00" height="20" fill="#ea580c" opacity="0.90"/>
+<text x="468.00" y="357" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.000</text>
+<text x="450" y="391" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step EMV trim</text>
+<rect x="460" y="376" width="0.00" height="20" fill="#ea580c" opacity="0.90"/>
+<text x="468.00" y="391" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.000</text>
+<text x="450" y="425" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Audio Jack</text>
+<rect x="460" y="410" width="0.00" height="20" fill="#ea580c" opacity="0.90"/>
+<text x="468.00" y="425" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.000</text>
+</svg>
+</div>
+<div class='card'><h2>Section OOS Rate</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="484" role="img" aria-label="Sections Ranked by OOS Rate (Percent)">
+<rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="38" font-size="26" font-family="Arial, sans-serif" font-weight="700" fill="#111827">Sections Ranked by OOS Rate (Percent)</text>
+<line x1="460" y1="60" x2="460" y2="444" stroke="#cbd5e1" stroke-width="1"/>
+<text x="450" y="85" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cover</text>
+<rect x="460" y="70" width="700.00" height="20" fill="#b45309" opacity="0.90"/>
+<text x="1168.00" y="85" font-size="12" font-family="Arial, sans-serif" fill="#111827">100.000</text>
+<text x="450" y="119" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cap plastic</text>
+<rect x="460" y="104" width="700.00" height="20" fill="#b45309" opacity="0.90"/>
+<text x="1168.00" y="119" font-size="12" font-family="Arial, sans-serif" fill="#111827">100.000</text>
+<text x="450" y="153" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cover</text>
+<rect x="460" y="138" width="254.55" height="20" fill="#b45309" opacity="0.90"/>
+<text x="722.55" y="153" font-size="12" font-family="Arial, sans-serif" fill="#111827">36.364</text>
+<text x="450" y="187" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cap plastic</text>
+<rect x="460" y="172" width="70.00" height="20" fill="#b45309" opacity="0.90"/>
+<text x="538.00" y="187" font-size="12" font-family="Arial, sans-serif" fill="#111827">10.000</text>
+<text x="450" y="221" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Display</text>
+<rect x="460" y="206" width="93.33" height="20" fill="#b45309" opacity="0.90"/>
+<text x="561.33" y="221" font-size="12" font-family="Arial, sans-serif" fill="#111827">13.333</text>
+<text x="450" y="255" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap power button</text>
+<rect x="460" y="240" width="17.50" height="20" fill="#b45309" opacity="0.90"/>
+<text x="485.50" y="255" font-size="12" font-family="Arial, sans-serif" fill="#111827">2.500</text>
+<text x="450" y="289" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap EMV trim</text>
+<rect x="460" y="274" width="17.50" height="20" fill="#b45309" opacity="0.90"/>
+<text x="485.50" y="289" font-size="12" font-family="Arial, sans-serif" fill="#111827">2.500</text>
+<text x="450" y="323" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Shell Antenna</text>
+<rect x="460" y="308" width="23.33" height="20" fill="#b45309" opacity="0.90"/>
+<text x="491.33" y="323" font-size="12" font-family="Arial, sans-serif" fill="#111827">3.333</text>
+<text x="450" y="357" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back logo</text>
+<rect x="460" y="342" width="0.00" height="20" fill="#b45309" opacity="0.90"/>
+<text x="468.00" y="357" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.000</text>
+<text x="450" y="391" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step EMV trim</text>
+<rect x="460" y="376" width="0.00" height="20" fill="#b45309" opacity="0.90"/>
+<text x="468.00" y="391" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.000</text>
+<text x="450" y="425" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Audio Jack</text>
+<rect x="460" y="410" width="0.00" height="20" fill="#b45309" opacity="0.90"/>
+<text x="468.00" y="425" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.000</text>
+</svg>
+</div>
+<div class='card'><h2>Unit-Level Spec Ranking</h2>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" role="img" aria-label="Units Ranked by Mean Spec Violation (Biggest -&gt; Smallest)">
+<rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="38" font-size="26" font-family="Arial, sans-serif" font-weight="700" fill="#111827">Units Ranked by Mean Spec Violation (Biggest -&gt; Smallest)</text>
+<line x1="460" y1="60" x2="460" y2="410" stroke="#cbd5e1" stroke-width="1"/>
+<text x="450" y="85" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Num 7 | P0-F3c | 609WS27601D00015</text>
+<rect x="460" y="70" width="700.00" height="20" fill="#0369a1" opacity="0.90"/>
+<text x="1168.00" y="85" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.035</text>
+<text x="450" y="119" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Num 1 | P0-F3a | 609WS27601500016</text>
+<rect x="460" y="104" width="691.77" height="20" fill="#0369a1" opacity="0.90"/>
+<text x="1159.77" y="119" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.035</text>
+<text x="450" y="153" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Num 3 | P0-F3a | 609WS27601500015</text>
+<rect x="460" y="138" width="519.26" height="20" fill="#0369a1" opacity="0.90"/>
+<text x="987.26" y="153" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.026</text>
+<text x="450" y="187" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Num 5 | P0-F3c | 609WS27601D00017</text>
+<rect x="460" y="172" width="508.26" height="20" fill="#0369a1" opacity="0.90"/>
+<text x="976.26" y="187" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.025</text>
+<text x="450" y="221" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Num 10 | P0-F3a | 609WS27601500008</text>
+<rect x="460" y="206" width="498.48" height="20" fill="#0369a1" opacity="0.90"/>
+<text x="966.48" y="221" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.025</text>
+<text x="450" y="255" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Num 9 | P0-F3c | 609WS27601D00008</text>
+<rect x="460" y="240" width="433.47" height="20" fill="#0369a1" opacity="0.90"/>
+<text x="901.47" y="255" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.022</text>
+<text x="450" y="289" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Num 2 | P0-F3a | 609WS27601500006</text>
+<rect x="460" y="274" width="427.27" height="20" fill="#0369a1" opacity="0.90"/>
+<text x="895.27" y="289" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.021</text>
+<text x="450" y="323" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Num 4 | P0-F3a | 609WS27601500017</text>
+<rect x="460" y="308" width="373.86" height="20" fill="#0369a1" opacity="0.90"/>
+<text x="841.86" y="323" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.019</text>
+<text x="450" y="357" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Num 6 | P0-F3a | 609WS27601500007</text>
+<rect x="460" y="342" width="270.01" height="20" fill="#0369a1" opacity="0.90"/>
+<text x="738.01" y="357" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.014</text>
+<text x="450" y="391" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Num 8 | P0-F3c | 609WS27601D00006</text>
+<rect x="460" y="376" width="233.33" height="20" fill="#0369a1" opacity="0.90"/>
+<text x="701.33" y="391" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.012</text>
+</svg>
+</div>
+<div class='card'><h2>Top 15 Spec Issues (Table)</h2><table>
+<tr><th>Rank</th><th>Point</th><th>Map Link</th><th>Location</th><th>Spec Limit</th><th>OOS Rate</th><th>Mean Violation</th><th>Max Violation</th><th>N</th></tr>
+<tr><td>1</td><td>Step back cover D6</td><td><a href="./k1_measurement_map.svg#pt-D6" target="_blank">D6</a></td><td>Back, back cover perimeter</td><td>-0.050 to 0.050</td><td>100.0%</td><td>0.295</td><td>0.550</td><td>5</td></tr>
+<tr><td>2</td><td>Step back cover D4</td><td><a href="./k1_measurement_map.svg#pt-D4" target="_blank">D4</a></td><td>Back, back cover perimeter</td><td>-0.050 to 0.050</td><td>100.0%</td><td>0.200</td><td>0.350</td><td>2</td></tr>
+<tr><td>3</td><td>Step back cap plastic G3</td><td><a href="./k1_measurement_map.svg#pt-G3" target="_blank">G3</a></td><td>Back, back cap plastic zone</td><td>-0.050 to 0.050</td><td>100.0%</td><td>0.183</td><td>0.250</td><td>6</td></tr>
+<tr><td>4</td><td>Step back cap plastic G2</td><td><a href="./k1_measurement_map.svg#pt-G2" target="_blank">G2</a></td><td>Back, back cap plastic zone</td><td>-0.050 to 0.050</td><td>100.0%</td><td>0.136</td><td>0.150</td><td>7</td></tr>
+<tr><td>5</td><td>Step back cover D3</td><td><a href="./k1_measurement_map.svg#pt-D3" target="_blank">D3</a></td><td>Back, back cover perimeter</td><td>-0.050 to 0.050</td><td>100.0%</td><td>0.117</td><td>0.150</td><td>3</td></tr>
+<tr><td>6</td><td>Step back cover D5</td><td><a href="./k1_measurement_map.svg#pt-D5" target="_blank">D5</a></td><td>Back, back cover perimeter</td><td>-0.050 to 0.050</td><td>100.0%</td><td>0.090</td><td>0.150</td><td>5</td></tr>
+<tr><td>7</td><td>Gap back cover D1</td><td><a href="./k1_measurement_map.svg#pt-D1" target="_blank">D1</a></td><td>Back, back cover perimeter</td><td>0.100 to 0.500</td><td>50.0%</td><td>0.085</td><td>0.250</td><td>10</td></tr>
+<tr><td>8</td><td>Gap back cover D11</td><td><a href="./k1_measurement_map.svg#pt-D11" target="_blank">D11</a></td><td>Back, back cover perimeter</td><td>0.100 to 0.500</td><td>60.0%</td><td>0.070</td><td>0.200</td><td>10</td></tr>
+<tr><td>9</td><td>Gap back cover D4</td><td><a href="./k1_measurement_map.svg#pt-D4" target="_blank">D4</a></td><td>Back, back cover perimeter</td><td>0.100 to 0.500</td><td>70.0%</td><td>0.065</td><td>0.250</td><td>10</td></tr>
+<tr><td>10</td><td>Gap back cap plastic G1</td><td><a href="./k1_measurement_map.svg#pt-G1" target="_blank">G1</a></td><td>Back, back cap plastic zone</td><td>0.000 to 0.200</td><td>20.0%</td><td>0.060</td><td>0.300</td><td>10</td></tr>
+<tr><td>11</td><td>Gap Display A2</td><td><a href="./k1_measurement_map.svg#pt-A2" target="_blank">A2</a></td><td>Front, display perimeter</td><td>0.150 to 0.550</td><td>30.0%</td><td>0.040</td><td>0.200</td><td>10</td></tr>
+<tr><td>12</td><td>Gap back cover D8</td><td><a href="./k1_measurement_map.svg#pt-D8" target="_blank">D8</a></td><td>Back, back cover perimeter</td><td>0.100 to 0.500</td><td>60.0%</td><td>0.035</td><td>0.100</td><td>10</td></tr>
+<tr><td>13</td><td>Gap Display A1</td><td><a href="./k1_measurement_map.svg#pt-A1" target="_blank">A1</a></td><td>Front, display perimeter</td><td>0.150 to 0.550</td><td>20.0%</td><td>0.035</td><td>0.200</td><td>10</td></tr>
+<tr><td>14</td><td>Gap back cover D3</td><td><a href="./k1_measurement_map.svg#pt-D3" target="_blank">D3</a></td><td>Back, back cover perimeter</td><td>0.100 to 0.500</td><td>50.0%</td><td>0.030</td><td>0.100</td><td>10</td></tr>
+<tr><td>15</td><td>Gap Display A4</td><td><a href="./k1_measurement_map.svg#pt-A4" target="_blank">A4</a></td><td>Front, display perimeter</td><td>0.150 to 0.550</td><td>30.0%</td><td>0.030</td><td>0.100</td><td>10</td></tr>
+</table></div>
+<div class='card'><h2>Most Compliant 10 Points (Table)</h2><table>
+<tr><th>Rank (best)</th><th>Point</th><th>Map Link</th><th>Location</th><th>Spec Limit</th><th>OOS Rate</th><th>Mean Violation</th><th>Max Violation</th><th>N</th></tr>
+<tr><td>1</td><td>Gap back logo E1</td><td><a href="./k1_measurement_map.svg#pt-E1" target="_blank">E1</a></td><td>Back, back logo zone</td><td>0.000 to 0.100</td><td>0.0%</td><td>0.000</td><td>0.000</td><td>10</td></tr>
+<tr><td>2</td><td>Gap back logo E2</td><td><a href="./k1_measurement_map.svg#pt-E2" target="_blank">E2</a></td><td>Back, back logo zone</td><td>0.000 to 0.100</td><td>0.0%</td><td>0.000</td><td>0.000</td><td>10</td></tr>
+<tr><td>3</td><td>Gap back logo E4</td><td><a href="./k1_measurement_map.svg#pt-E4" target="_blank">E4</a></td><td>Back, back logo zone</td><td>0.000 to 0.100</td><td>0.0%</td><td>0.000</td><td>0.000</td><td>10</td></tr>
+<tr><td>4</td><td>Gap EMV trim B3</td><td><a href="./k1_measurement_map.svg#pt-B3" target="_blank">B3</a></td><td>Front, EMV trim area</td><td>0.000 to 0.400</td><td>0.0%</td><td>0.000</td><td>0.000</td><td>10</td></tr>
+<tr><td>5</td><td>Gap back logo E3</td><td><a href="./k1_measurement_map.svg#pt-E3" target="_blank">E3</a></td><td>Back, back logo zone</td><td>0.000 to 0.100</td><td>0.0%</td><td>0.000</td><td>0.000</td><td>10</td></tr>
+<tr><td>6</td><td>Gap EMV trim B4</td><td><a href="./k1_measurement_map.svg#pt-B4" target="_blank">B4</a></td><td>Front, EMV trim area</td><td>0.000 to 0.400</td><td>0.0%</td><td>0.000</td><td>0.000</td><td>10</td></tr>
+<tr><td>7</td><td>Gap Audio Jack C3</td><td><a href="./k1_measurement_map.svg#pt-C3" target="_blank">C3</a></td><td>Front, audio jack side</td><td>0.000 to 0.300</td><td>0.0%</td><td>0.000</td><td>0.000</td><td>10</td></tr>
+<tr><td>8</td><td>Gap Audio Jack C2</td><td><a href="./k1_measurement_map.svg#pt-C2" target="_blank">C2</a></td><td>Front, audio jack side</td><td>0.000 to 0.300</td><td>0.0%</td><td>0.000</td><td>0.000</td><td>10</td></tr>
+<tr><td>9</td><td>Gap back cap plastic G3</td><td><a href="./k1_measurement_map.svg#pt-G3" target="_blank">G3</a></td><td>Back, back cap plastic zone</td><td>0.000 to 0.200</td><td>0.0%</td><td>0.000</td><td>0.000</td><td>10</td></tr>
+<tr><td>10</td><td>Gap Audio Jack C1</td><td><a href="./k1_measurement_map.svg#pt-C1" target="_blank">C1</a></td><td>Front, audio jack side</td><td>0.000 to 0.300</td><td>0.0%</td><td>0.000</td><td>0.000</td><td>10</td></tr>
+</table></div>
+<div class='card'><h2>Top Individual OOS Observations</h2><table>
+<tr><th>Rank</th><th>Unit</th><th>Config</th><th>SN</th><th>Point</th><th>Value</th><th>Spec</th><th>Violation</th></tr>
+<tr><td>1</td><td>7</td><td>P0-F3c</td><td>609WS27601D00015</td><td>Step back cover D6</td><td>0.600</td><td>-0.050 to 0.050</td><td>0.550</td></tr>
+<tr><td>2</td><td>9</td><td>P0-F3c</td><td>609WS27601D00008</td><td>Step back cover D6</td><td>0.500</td><td>-0.050 to 0.050</td><td>0.450</td></tr>
+<tr><td>3</td><td>1</td><td>P0-F3a</td><td>609WS27601500016</td><td>Step back cover D4</td><td>0.400</td><td>-0.050 to 0.050</td><td>0.350</td></tr>
+<tr><td>4</td><td>2</td><td>P0-F3a</td><td>609WS27601500006</td><td>Gap back cap plastic G1</td><td>0.500</td><td>0.000 to 0.200</td><td>0.300</td></tr>
+<tr><td>5</td><td>5</td><td>P0-F3c</td><td>609WS27601D00017</td><td>Gap back cap plastic G1</td><td>0.500</td><td>0.000 to 0.200</td><td>0.300</td></tr>
+<tr><td>6</td><td>1</td><td>P0-F3a</td><td>609WS27601500016</td><td>Step back cap plastic G3</td><td>0.300</td><td>-0.050 to 0.050</td><td>0.250</td></tr>
+<tr><td>7</td><td>3</td><td>P0-F3a</td><td>609WS27601500015</td><td>Step back cap plastic G3</td><td>0.300</td><td>-0.050 to 0.050</td><td>0.250</td></tr>
+<tr><td>8</td><td>4</td><td>P0-F3a</td><td>609WS27601500017</td><td>Gap back cover D4</td><td>0.750</td><td>0.100 to 0.500</td><td>0.250</td></tr>
+<tr><td>9</td><td>4</td><td>P0-F3a</td><td>609WS27601500017</td><td>Gap back cover D9</td><td>0.750</td><td>0.100 to 0.500</td><td>0.250</td></tr>
+<tr><td>10</td><td>6</td><td>P0-F3a</td><td>609WS27601500007</td><td>Step back cover D6</td><td>0.300</td><td>-0.050 to 0.050</td><td>0.250</td></tr>
+<tr><td>11</td><td>7</td><td>P0-F3c</td><td>609WS27601D00015</td><td>Gap back cover D1</td><td>0.750</td><td>0.100 to 0.500</td><td>0.250</td></tr>
+<tr><td>12</td><td>3</td><td>P0-F3a</td><td>609WS27601500015</td><td>Gap back cover D1</td><td>0.700</td><td>0.100 to 0.500</td><td>0.200</td></tr>
+<tr><td>13</td><td>3</td><td>P0-F3a</td><td>609WS27601500015</td><td>Gap back cover D2</td><td>0.700</td><td>0.100 to 0.500</td><td>0.200</td></tr>
+<tr><td>14</td><td>7</td><td>P0-F3c</td><td>609WS27601D00015</td><td>Gap back cover D11</td><td>0.700</td><td>0.100 to 0.500</td><td>0.200</td></tr>
+<tr><td>15</td><td>10</td><td>P0-F3a</td><td>609WS27601500008</td><td>Gap Display A1</td><td>0.750</td><td>0.150 to 0.550</td><td>0.200</td></tr>
+<tr><td>16</td><td>10</td><td>P0-F3a</td><td>609WS27601500008</td><td>Gap Display A2</td><td>0.750</td><td>0.150 to 0.550</td><td>0.200</td></tr>
+<tr><td>17</td><td>10</td><td>P0-F3a</td><td>609WS27601500008</td><td>Gap back cover D1</td><td>0.700</td><td>0.100 to 0.500</td><td>0.200</td></tr>
+<tr><td>18</td><td>1</td><td>P0-F3a</td><td>609WS27601500016</td><td>Step back cover D5</td><td>0.200</td><td>-0.050 to 0.050</td><td>0.150</td></tr>
+<tr><td>19</td><td>1</td><td>P0-F3a</td><td>609WS27601500016</td><td>Step back cap plastic G2</td><td>0.200</td><td>-0.050 to 0.050</td><td>0.150</td></tr>
+<tr><td>20</td><td>2</td><td>P0-F3a</td><td>609WS27601500006</td><td>Step back cover D5</td><td>0.200</td><td>-0.050 to 0.050</td><td>0.150</td></tr>
+<tr><td>21</td><td>2</td><td>P0-F3a</td><td>609WS27601500006</td><td>Step back cap plastic G2</td><td>0.200</td><td>-0.050 to 0.050</td><td>0.150</td></tr>
+<tr><td>22</td><td>2</td><td>P0-F3a</td><td>609WS27601500006</td><td>Step back cap plastic G3</td><td>0.200</td><td>-0.050 to 0.050</td><td>0.150</td></tr>
+<tr><td>23</td><td>3</td><td>P0-F3a</td><td>609WS27601500015</td><td>Step back cap plastic G2</td><td>0.200</td><td>-0.050 to 0.050</td><td>0.150</td></tr>
+<tr><td>24</td><td>4</td><td>P0-F3a</td><td>609WS27601500017</td><td>Step back cap plastic G2</td><td>0.200</td><td>-0.050 to 0.050</td><td>0.150</td></tr>
+<tr><td>25</td><td>4</td><td>P0-F3a</td><td>609WS27601500017</td><td>Step back cap plastic G3</td><td>0.200</td><td>-0.050 to 0.050</td><td>0.150</td></tr>
+<tr><td>26</td><td>5</td><td>P0-F3c</td><td>609WS27601D00017</td><td>Gap back cover D1</td><td>0.650</td><td>0.100 to 0.500</td><td>0.150</td></tr>
+<tr><td>27</td><td>5</td><td>P0-F3c</td><td>609WS27601D00017</td><td>Gap back cover D11</td><td>0.650</td><td>0.100 to 0.500</td><td>0.150</td></tr>
+<tr><td>28</td><td>5</td><td>P0-F3c</td><td>609WS27601D00017</td><td>Step back cover D6</td><td>0.200</td><td>-0.050 to 0.050</td><td>0.150</td></tr>
+<tr><td>29</td><td>5</td><td>P0-F3c</td><td>609WS27601D00017</td><td>Step back cap plastic G2</td><td>0.200</td><td>-0.050 to 0.050</td><td>0.150</td></tr>
+<tr><td>30</td><td>5</td><td>P0-F3c</td><td>609WS27601D00017</td><td>Step back cap plastic G3</td><td>0.200</td><td>-0.050 to 0.050</td><td>0.150</td></tr>
+</table></div>
+</body></html>

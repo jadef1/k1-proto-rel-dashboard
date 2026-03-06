@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="484" role="img" aria-label="Sections Ranked by OOS Rate (Percent)">
+<rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="38" font-size="26" font-family="Arial, sans-serif" font-weight="700" fill="#111827">Sections Ranked by OOS Rate (Percent)</text>
+<line x1="460" y1="60" x2="460" y2="444" stroke="#cbd5e1" stroke-width="1"/>
+<text x="450" y="85" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cover</text>
+<rect x="460" y="70" width="700.00" height="20" fill="#b45309" opacity="0.90"/>
+<text x="1168.00" y="85" font-size="12" font-family="Arial, sans-serif" fill="#111827">100.000</text>
+<text x="450" y="119" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cap plastic</text>
+<rect x="460" y="104" width="700.00" height="20" fill="#b45309" opacity="0.90"/>
+<text x="1168.00" y="119" font-size="12" font-family="Arial, sans-serif" fill="#111827">100.000</text>
+<text x="450" y="153" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cover</text>
+<rect x="460" y="138" width="254.55" height="20" fill="#b45309" opacity="0.90"/>
+<text x="722.55" y="153" font-size="12" font-family="Arial, sans-serif" fill="#111827">36.364</text>
+<text x="450" y="187" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cap plastic</text>
+<rect x="460" y="172" width="70.00" height="20" fill="#b45309" opacity="0.90"/>
+<text x="538.00" y="187" font-size="12" font-family="Arial, sans-serif" fill="#111827">10.000</text>
+<text x="450" y="221" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Display</text>
+<rect x="460" y="206" width="93.33" height="20" fill="#b45309" opacity="0.90"/>
+<text x="561.33" y="221" font-size="12" font-family="Arial, sans-serif" fill="#111827">13.333</text>
+<text x="450" y="255" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap power button</text>
+<rect x="460" y="240" width="17.50" height="20" fill="#b45309" opacity="0.90"/>
+<text x="485.50" y="255" font-size="12" font-family="Arial, sans-serif" fill="#111827">2.500</text>
+<text x="450" y="289" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap EMV trim</text>
+<rect x="460" y="274" width="17.50" height="20" fill="#b45309" opacity="0.90"/>
+<text x="485.50" y="289" font-size="12" font-family="Arial, sans-serif" fill="#111827">2.500</text>
+<text x="450" y="323" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Shell Antenna</text>
+<rect x="460" y="308" width="23.33" height="20" fill="#b45309" opacity="0.90"/>
+<text x="491.33" y="323" font-size="12" font-family="Arial, sans-serif" fill="#111827">3.333</text>
+<text x="450" y="357" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back logo</text>
+<rect x="460" y="342" width="0.00" height="20" fill="#b45309" opacity="0.90"/>
+<text x="468.00" y="357" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.000</text>
+<text x="450" y="391" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step EMV trim</text>
+<rect x="460" y="376" width="0.00" height="20" fill="#b45309" opacity="0.90"/>
+<text x="468.00" y="391" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.000</text>
+<text x="450" y="425" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Audio Jack</text>
+<rect x="460" y="410" width="0.00" height="20" fill="#b45309" opacity="0.90"/>
+<text x="468.00" y="425" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.000</text>
+</svg>

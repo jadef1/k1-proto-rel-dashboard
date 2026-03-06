@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" role="img" aria-label="Top Spec Violations by Point (Biggest -&gt; Smallest)">
+<rect x="0" y="0" width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="38" font-size="26" font-family="Arial, sans-serif" font-weight="700" fill="#111827">Top Spec Violations by Point (Biggest -&gt; Smallest)</text>
+<line x1="460" y1="60" x2="460" y2="580" stroke="#cbd5e1" stroke-width="1"/>
+<text x="450" y="85" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cover D6</text>
+<rect x="460" y="70" width="700.00" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="1168.00" y="85" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.295</text>
+<text x="450" y="119" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cover D4</text>
+<rect x="460" y="104" width="474.58" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="942.58" y="119" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.200</text>
+<text x="450" y="153" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cap plastic G3</text>
+<rect x="460" y="138" width="435.03" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="903.03" y="153" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.183</text>
+<text x="450" y="187" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cap plastic G2</text>
+<rect x="460" y="172" width="322.03" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="790.03" y="187" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.136</text>
+<text x="450" y="221" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cover D3</text>
+<rect x="460" y="206" width="276.84" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="744.84" y="221" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.117</text>
+<text x="450" y="255" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Step back cover D5</text>
+<rect x="460" y="240" width="213.56" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="681.56" y="255" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.090</text>
+<text x="450" y="289" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cover D1</text>
+<rect x="460" y="274" width="201.69" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="669.69" y="289" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.085</text>
+<text x="450" y="323" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cover D11</text>
+<rect x="460" y="308" width="166.10" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="634.10" y="323" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.070</text>
+<text x="450" y="357" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cover D4</text>
+<rect x="460" y="342" width="154.24" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="622.24" y="357" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.065</text>
+<text x="450" y="391" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cap plastic G1</text>
+<rect x="460" y="376" width="142.37" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="610.37" y="391" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.060</text>
+<text x="450" y="425" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Display A2</text>
+<rect x="460" y="410" width="94.92" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="562.92" y="425" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.040</text>
+<text x="450" y="459" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cover D8</text>
+<rect x="460" y="444" width="83.05" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="551.05" y="459" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.035</text>
+<text x="450" y="493" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Display A1</text>
+<rect x="460" y="478" width="83.05" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="551.05" y="493" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.035</text>
+<text x="450" y="527" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap back cover D3</text>
+<rect x="460" y="512" width="71.19" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="539.19" y="527" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.030</text>
+<text x="450" y="561" text-anchor="end" font-size="13" font-family="Arial, sans-serif" fill="#1f2937">Gap Display A4</text>
+<rect x="460" y="546" width="71.19" height="20" fill="#dc2626" opacity="0.90"/>
+<text x="539.19" y="561" font-size="12" font-family="Arial, sans-serif" fill="#111827">0.030</text>
+</svg>
